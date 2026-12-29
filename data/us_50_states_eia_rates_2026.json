@@ -1,0 +1,421 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-28",
+  "reference_period": "2025-2026 EIA residential average reference values",
+  "unit": "USD cents per kWh (average residential; excludes custom Time-of-Use plans)",
+  "summary": {
+    "count": 50,
+    "simple_average_cents_per_kwh": 17.9,
+    "lowest": {
+      "state": "Idaho",
+      "cents_per_kwh": 11.9
+    },
+    "highest": {
+      "state": "Hawaii",
+      "cents_per_kwh": 48.3
+    }
+  },
+  "source_site": "https://evcosthq.com/states",
+  "states": [
+    {
+      "slug": "alabama",
+      "state": "Alabama",
+      "abbr": "AL",
+      "residential_rate_cents_per_kwh": 15.8,
+      "residential_rate_usd_per_kwh": 0.158,
+      "page_url": "https://evcosthq.com/states/alabama"
+    },
+    {
+      "slug": "alaska",
+      "state": "Alaska",
+      "abbr": "AK",
+      "residential_rate_cents_per_kwh": 25.1,
+      "residential_rate_usd_per_kwh": 0.251,
+      "page_url": "https://evcosthq.com/states/alaska"
+    },
+    {
+      "slug": "arizona",
+      "state": "Arizona",
+      "abbr": "AZ",
+      "residential_rate_cents_per_kwh": 15.4,
+      "residential_rate_usd_per_kwh": 0.154,
+      "page_url": "https://evcosthq.com/states/arizona"
+    },
+    {
+      "slug": "arkansas",
+      "state": "Arkansas",
+      "abbr": "AR",
+      "residential_rate_cents_per_kwh": 13.1,
+      "residential_rate_usd_per_kwh": 0.131,
+      "page_url": "https://evcosthq.com/states/arkansas"
+    },
+    {
+      "slug": "california",
+      "state": "California",
+      "abbr": "CA",
+      "residential_rate_cents_per_kwh": 30.9,
+      "residential_rate_usd_per_kwh": 0.309,
+      "page_url": "https://evcosthq.com/states/california"
+    },
+    {
+      "slug": "colorado",
+      "state": "Colorado",
+      "abbr": "CO",
+      "residential_rate_cents_per_kwh": 15.6,
+      "residential_rate_usd_per_kwh": 0.156,
+      "page_url": "https://evcosthq.com/states/colorado"
+    },
+    {
+      "slug": "connecticut",
+      "state": "Connecticut",
+      "abbr": "CT",
+      "residential_rate_cents_per_kwh": 29.8,
+      "residential_rate_usd_per_kwh": 0.298,
+      "page_url": "https://evcosthq.com/states/connecticut"
+    },
+    {
+      "slug": "delaware",
+      "state": "Delaware",
+      "abbr": "DE",
+      "residential_rate_cents_per_kwh": 16.9,
+      "residential_rate_usd_per_kwh": 0.169,
+      "page_url": "https://evcosthq.com/states/delaware"
+    },
+    {
+      "slug": "florida",
+      "state": "Florida",
+      "abbr": "FL",
+      "residential_rate_cents_per_kwh": 15.7,
+      "residential_rate_usd_per_kwh": 0.157,
+      "page_url": "https://evcosthq.com/states/florida"
+    },
+    {
+      "slug": "georgia",
+      "state": "Georgia",
+      "abbr": "GA",
+      "residential_rate_cents_per_kwh": 15.1,
+      "residential_rate_usd_per_kwh": 0.151,
+      "page_url": "https://evcosthq.com/states/georgia"
+    },
+    {
+      "slug": "hawaii",
+      "state": "Hawaii",
+      "abbr": "HI",
+      "residential_rate_cents_per_kwh": 48.3,
+      "residential_rate_usd_per_kwh": 0.483,
+      "page_url": "https://evcosthq.com/states/hawaii"
+    },
+    {
+      "slug": "idaho",
+      "state": "Idaho",
+      "abbr": "ID",
+      "residential_rate_cents_per_kwh": 11.9,
+      "residential_rate_usd_per_kwh": 0.119,
+      "page_url": "https://evcosthq.com/states/idaho"
+    },
+    {
+      "slug": "illinois",
+      "state": "Illinois",
+      "abbr": "IL",
+      "residential_rate_cents_per_kwh": 16.8,
+      "residential_rate_usd_per_kwh": 0.168,
+      "page_url": "https://evcosthq.com/states/illinois"
+    },
+    {
+      "slug": "indiana",
+      "state": "Indiana",
+      "abbr": "IN",
+      "residential_rate_cents_per_kwh": 15.5,
+      "residential_rate_usd_per_kwh": 0.155,
+      "page_url": "https://evcosthq.com/states/indiana"
+    },
+    {
+      "slug": "iowa",
+      "state": "Iowa",
+      "abbr": "IA",
+      "residential_rate_cents_per_kwh": 14.3,
+      "residential_rate_usd_per_kwh": 0.143,
+      "page_url": "https://evcosthq.com/states/iowa"
+    },
+    {
+      "slug": "kansas",
+      "state": "Kansas",
+      "abbr": "KS",
+      "residential_rate_cents_per_kwh": 14.5,
+      "residential_rate_usd_per_kwh": 0.145,
+      "page_url": "https://evcosthq.com/states/kansas"
+    },
+    {
+      "slug": "kentucky",
+      "state": "Kentucky",
+      "abbr": "KY",
+      "residential_rate_cents_per_kwh": 13.4,
+      "residential_rate_usd_per_kwh": 0.134,
+      "page_url": "https://evcosthq.com/states/kentucky"
+    },
+    {
+      "slug": "louisiana",
+      "state": "Louisiana",
+      "abbr": "LA",
+      "residential_rate_cents_per_kwh": 12.6,
+      "residential_rate_usd_per_kwh": 0.126,
+      "page_url": "https://evcosthq.com/states/louisiana"
+    },
+    {
+      "slug": "maine",
+      "state": "Maine",
+      "abbr": "ME",
+      "residential_rate_cents_per_kwh": 26.2,
+      "residential_rate_usd_per_kwh": 0.262,
+      "page_url": "https://evcosthq.com/states/maine"
+    },
+    {
+      "slug": "maryland",
+      "state": "Maryland",
+      "abbr": "MD",
+      "residential_rate_cents_per_kwh": 18.2,
+      "residential_rate_usd_per_kwh": 0.182,
+      "page_url": "https://evcosthq.com/states/maryland"
+    },
+    {
+      "slug": "massachusetts",
+      "state": "Massachusetts",
+      "abbr": "MA",
+      "residential_rate_cents_per_kwh": 30.1,
+      "residential_rate_usd_per_kwh": 0.301,
+      "page_url": "https://evcosthq.com/states/massachusetts"
+    },
+    {
+      "slug": "michigan",
+      "state": "Michigan",
+      "abbr": "MI",
+      "residential_rate_cents_per_kwh": 19.4,
+      "residential_rate_usd_per_kwh": 0.194,
+      "page_url": "https://evcosthq.com/states/michigan"
+    },
+    {
+      "slug": "minnesota",
+      "state": "Minnesota",
+      "abbr": "MN",
+      "residential_rate_cents_per_kwh": 15.9,
+      "residential_rate_usd_per_kwh": 0.159,
+      "page_url": "https://evcosthq.com/states/minnesota"
+    },
+    {
+      "slug": "mississippi",
+      "state": "Mississippi",
+      "abbr": "MS",
+      "residential_rate_cents_per_kwh": 13.9,
+      "residential_rate_usd_per_kwh": 0.139,
+      "page_url": "https://evcosthq.com/states/mississippi"
+    },
+    {
+      "slug": "missouri",
+      "state": "Missouri",
+      "abbr": "MO",
+      "residential_rate_cents_per_kwh": 13.8,
+      "residential_rate_usd_per_kwh": 0.138,
+      "page_url": "https://evcosthq.com/states/missouri"
+    },
+    {
+      "slug": "montana",
+      "state": "Montana",
+      "abbr": "MT",
+      "residential_rate_cents_per_kwh": 13.2,
+      "residential_rate_usd_per_kwh": 0.132,
+      "page_url": "https://evcosthq.com/states/montana"
+    },
+    {
+      "slug": "nebraska",
+      "state": "Nebraska",
+      "abbr": "NE",
+      "residential_rate_cents_per_kwh": 12.4,
+      "residential_rate_usd_per_kwh": 0.124,
+      "page_url": "https://evcosthq.com/states/nebraska"
+    },
+    {
+      "slug": "nevada",
+      "state": "Nevada",
+      "abbr": "NV",
+      "residential_rate_cents_per_kwh": 16.2,
+      "residential_rate_usd_per_kwh": 0.162,
+      "page_url": "https://evcosthq.com/states/nevada"
+    },
+    {
+      "slug": "new-hampshire",
+      "state": "New Hampshire",
+      "abbr": "NH",
+      "residential_rate_cents_per_kwh": 25.6,
+      "residential_rate_usd_per_kwh": 0.256,
+      "page_url": "https://evcosthq.com/states/new-hampshire"
+    },
+    {
+      "slug": "new-jersey",
+      "state": "New Jersey",
+      "abbr": "NJ",
+      "residential_rate_cents_per_kwh": 19.8,
+      "residential_rate_usd_per_kwh": 0.198,
+      "page_url": "https://evcosthq.com/states/new-jersey"
+    },
+    {
+      "slug": "new-mexico",
+      "state": "New Mexico",
+      "abbr": "NM",
+      "residential_rate_cents_per_kwh": 14.9,
+      "residential_rate_usd_per_kwh": 0.149,
+      "page_url": "https://evcosthq.com/states/new-mexico"
+    },
+    {
+      "slug": "new-york",
+      "state": "New York",
+      "abbr": "NY",
+      "residential_rate_cents_per_kwh": 28.4,
+      "residential_rate_usd_per_kwh": 0.284,
+      "page_url": "https://evcosthq.com/states/new-york"
+    },
+    {
+      "slug": "north-carolina",
+      "state": "North Carolina",
+      "abbr": "NC",
+      "residential_rate_cents_per_kwh": 14.6,
+      "residential_rate_usd_per_kwh": 0.146,
+      "page_url": "https://evcosthq.com/states/north-carolina"
+    },
+    {
+      "slug": "north-dakota",
+      "state": "North Dakota",
+      "abbr": "ND",
+      "residential_rate_cents_per_kwh": 12.1,
+      "residential_rate_usd_per_kwh": 0.121,
+      "page_url": "https://evcosthq.com/states/north-dakota"
+    },
+    {
+      "slug": "ohio",
+      "state": "Ohio",
+      "abbr": "OH",
+      "residential_rate_cents_per_kwh": 16.3,
+      "residential_rate_usd_per_kwh": 0.163,
+      "page_url": "https://evcosthq.com/states/ohio"
+    },
+    {
+      "slug": "oklahoma",
+      "state": "Oklahoma",
+      "abbr": "OK",
+      "residential_rate_cents_per_kwh": 12.9,
+      "residential_rate_usd_per_kwh": 0.129,
+      "page_url": "https://evcosthq.com/states/oklahoma"
+    },
+    {
+      "slug": "oregon",
+      "state": "Oregon",
+      "abbr": "OR",
+      "residential_rate_cents_per_kwh": 15.2,
+      "residential_rate_usd_per_kwh": 0.152,
+      "page_url": "https://evcosthq.com/states/oregon"
+    },
+    {
+      "slug": "pennsylvania",
+      "state": "Pennsylvania",
+      "abbr": "PA",
+      "residential_rate_cents_per_kwh": 18.6,
+      "residential_rate_usd_per_kwh": 0.186,
+      "page_url": "https://evcosthq.com/states/pennsylvania"
+    },
+    {
+      "slug": "rhode-island",
+      "state": "Rhode Island",
+      "abbr": "RI",
+      "residential_rate_cents_per_kwh": 28.9,
+      "residential_rate_usd_per_kwh": 0.289,
+      "page_url": "https://evcosthq.com/states/rhode-island"
+    },
+    {
+      "slug": "south-carolina",
+      "state": "South Carolina",
+      "abbr": "SC",
+      "residential_rate_cents_per_kwh": 14.8,
+      "residential_rate_usd_per_kwh": 0.148,
+      "page_url": "https://evcosthq.com/states/south-carolina"
+    },
+    {
+      "slug": "south-dakota",
+      "state": "South Dakota",
+      "abbr": "SD",
+      "residential_rate_cents_per_kwh": 13.3,
+      "residential_rate_usd_per_kwh": 0.133,
+      "page_url": "https://evcosthq.com/states/south-dakota"
+    },
+    {
+      "slug": "tennessee",
+      "state": "Tennessee",
+      "abbr": "TN",
+      "residential_rate_cents_per_kwh": 13.2,
+      "residential_rate_usd_per_kwh": 0.132,
+      "page_url": "https://evcosthq.com/states/tennessee"
+    },
+    {
+      "slug": "texas",
+      "state": "Texas",
+      "abbr": "TX",
+      "residential_rate_cents_per_kwh": 16.0,
+      "residential_rate_usd_per_kwh": 0.16,
+      "page_url": "https://evcosthq.com/states/texas"
+    },
+    {
+      "slug": "utah",
+      "state": "Utah",
+      "abbr": "UT",
+      "residential_rate_cents_per_kwh": 12.2,
+      "residential_rate_usd_per_kwh": 0.122,
+      "page_url": "https://evcosthq.com/states/utah"
+    },
+    {
+      "slug": "vermont",
+      "state": "Vermont",
+      "abbr": "VT",
+      "residential_rate_cents_per_kwh": 22.8,
+      "residential_rate_usd_per_kwh": 0.228,
+      "page_url": "https://evcosthq.com/states/vermont"
+    },
+    {
+      "slug": "virginia",
+      "state": "Virginia",
+      "abbr": "VA",
+      "residential_rate_cents_per_kwh": 15.3,
+      "residential_rate_usd_per_kwh": 0.153,
+      "page_url": "https://evcosthq.com/states/virginia"
+    },
+    {
+      "slug": "washington",
+      "state": "Washington",
+      "abbr": "WA",
+      "residential_rate_cents_per_kwh": 15.0,
+      "residential_rate_usd_per_kwh": 0.15,
+      "page_url": "https://evcosthq.com/states/washington"
+    },
+    {
+      "slug": "west-virginia",
+      "state": "West Virginia",
+      "abbr": "WV",
+      "residential_rate_cents_per_kwh": 14.9,
+      "residential_rate_usd_per_kwh": 0.149,
+      "page_url": "https://evcosthq.com/states/west-virginia"
+    },
+    {
+      "slug": "wisconsin",
+      "state": "Wisconsin",
+      "abbr": "WI",
+      "residential_rate_cents_per_kwh": 17.5,
+      "residential_rate_usd_per_kwh": 0.175,
+      "page_url": "https://evcosthq.com/states/wisconsin"
+    },
+    {
+      "slug": "wyoming",
+      "state": "Wyoming",
+      "abbr": "WY",
+      "residential_rate_cents_per_kwh": 12.7,
+      "residential_rate_usd_per_kwh": 0.127,
+      "page_url": "https://evcosthq.com/states/wyoming"
+    }
+  ]
+}

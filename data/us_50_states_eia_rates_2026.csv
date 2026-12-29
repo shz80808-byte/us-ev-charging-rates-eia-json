@@ -1,0 +1,51 @@
+slug,state,abbr,residential_rate_cents_per_kwh,residential_rate_usd_per_kwh,page_url
+alabama,Alabama,AL,15.8,0.158,https://evcosthq.com/states/alabama
+alaska,Alaska,AK,25.1,0.251,https://evcosthq.com/states/alaska
+arizona,Arizona,AZ,15.4,0.154,https://evcosthq.com/states/arizona
+arkansas,Arkansas,AR,13.1,0.131,https://evcosthq.com/states/arkansas
+california,California,CA,30.9,0.309,https://evcosthq.com/states/california
+colorado,Colorado,CO,15.6,0.156,https://evcosthq.com/states/colorado
+connecticut,Connecticut,CT,29.8,0.298,https://evcosthq.com/states/connecticut
+delaware,Delaware,DE,16.9,0.169,https://evcosthq.com/states/delaware
+florida,Florida,FL,15.7,0.157,https://evcosthq.com/states/florida
+georgia,Georgia,GA,15.1,0.151,https://evcosthq.com/states/georgia
+hawaii,Hawaii,HI,48.3,0.483,https://evcosthq.com/states/hawaii
+idaho,Idaho,ID,11.9,0.119,https://evcosthq.com/states/idaho
+illinois,Illinois,IL,16.8,0.168,https://evcosthq.com/states/illinois
+indiana,Indiana,IN,15.5,0.155,https://evcosthq.com/states/indiana
+iowa,Iowa,IA,14.3,0.143,https://evcosthq.com/states/iowa
+kansas,Kansas,KS,14.5,0.145,https://evcosthq.com/states/kansas
+kentucky,Kentucky,KY,13.4,0.134,https://evcosthq.com/states/kentucky
+louisiana,Louisiana,LA,12.6,0.126,https://evcosthq.com/states/louisiana
+maine,Maine,ME,26.2,0.262,https://evcosthq.com/states/maine
+maryland,Maryland,MD,18.2,0.182,https://evcosthq.com/states/maryland
+massachusetts,Massachusetts,MA,30.1,0.301,https://evcosthq.com/states/massachusetts
+michigan,Michigan,MI,19.4,0.194,https://evcosthq.com/states/michigan
+minnesota,Minnesota,MN,15.9,0.159,https://evcosthq.com/states/minnesota
+mississippi,Mississippi,MS,13.9,0.139,https://evcosthq.com/states/mississippi
+missouri,Missouri,MO,13.8,0.138,https://evcosthq.com/states/missouri
+montana,Montana,MT,13.2,0.132,https://evcosthq.com/states/montana
+nebraska,Nebraska,NE,12.4,0.124,https://evcosthq.com/states/nebraska
+nevada,Nevada,NV,16.2,0.162,https://evcosthq.com/states/nevada
+new-hampshire,New Hampshire,NH,25.6,0.256,https://evcosthq.com/states/new-hampshire
+new-jersey,New Jersey,NJ,19.8,0.198,https://evcosthq.com/states/new-jersey
+new-mexico,New Mexico,NM,14.9,0.149,https://evcosthq.com/states/new-mexico
+new-york,New York,NY,28.4,0.284,https://evcosthq.com/states/new-york
+north-carolina,North Carolina,NC,14.6,0.146,https://evcosthq.com/states/north-carolina
+north-dakota,North Dakota,ND,12.1,0.121,https://evcosthq.com/states/north-dakota
+ohio,Ohio,OH,16.3,0.163,https://evcosthq.com/states/ohio
+oklahoma,Oklahoma,OK,12.9,0.129,https://evcosthq.com/states/oklahoma
+oregon,Oregon,OR,15.2,0.152,https://evcosthq.com/states/oregon
+pennsylvania,Pennsylvania,PA,18.6,0.186,https://evcosthq.com/states/pennsylvania
+rhode-island,Rhode Island,RI,28.9,0.289,https://evcosthq.com/states/rhode-island
+south-carolina,South Carolina,SC,14.8,0.148,https://evcosthq.com/states/south-carolina
+south-dakota,South Dakota,SD,13.3,0.133,https://evcosthq.com/states/south-dakota
+tennessee,Tennessee,TN,13.2,0.132,https://evcosthq.com/states/tennessee
+texas,Texas,TX,16.0,0.16,https://evcosthq.com/states/texas
+utah,Utah,UT,12.2,0.122,https://evcosthq.com/states/utah
+vermont,Vermont,VT,22.8,0.228,https://evcosthq.com/states/vermont
+virginia,Virginia,VA,15.3,0.153,https://evcosthq.com/states/virginia
+washington,Washington,WA,15.0,0.15,https://evcosthq.com/states/washington
+west-virginia,West Virginia,WV,14.9,0.149,https://evcosthq.com/states/west-virginia
+wisconsin,Wisconsin,WI,17.5,0.175,https://evcosthq.com/states/wisconsin
+wyoming,Wyoming,WY,12.7,0.127,https://evcosthq.com/states/wyoming

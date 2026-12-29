@@ -1,0 +1,21 @@
+slug,model,usable_battery_kwh,epa_range_miles,efficiency_kwh_per_mile_epa,segment,page_url
+tesla-model-y,Tesla Model Y Long Range,75.0,311,0.2412,Compact SUV,https://evcosthq.com/models/tesla-model-y
+tesla-model-3,Tesla Model 3 Long Range,75.0,341,0.2199,Sedan,https://evcosthq.com/models/tesla-model-3
+tesla-cybertruck,Tesla Cybertruck AWD,123.0,325,0.3785,Electric Pickup,https://evcosthq.com/models/tesla-cybertruck
+tesla-model-s,Tesla Model S AWD,95.0,402,0.2363,Luxury Sedan,https://evcosthq.com/models/tesla-model-s
+tesla-model-x,Tesla Model X AWD,95.0,335,0.2836,Luxury SUV,https://evcosthq.com/models/tesla-model-x
+hyundai-ioniq-5,Hyundai Ioniq 5 Long Range,84.0,318,0.2642,Compact SUV,https://evcosthq.com/models/hyundai-ioniq-5
+hyundai-ioniq-6,Hyundai Ioniq 6 Long Range,77.4,342,0.2263,Sedan,https://evcosthq.com/models/hyundai-ioniq-6
+kia-ev6,Kia EV6 Long Range,84.0,319,0.2633,Compact SUV,https://evcosthq.com/models/kia-ev6
+kia-ev9,Kia EV9 Long Range,99.8,304,0.3283,3-Row SUV,https://evcosthq.com/models/kia-ev9
+ford-mustang-mach-e,Ford Mustang Mach-E Extended,91.0,320,0.2844,Compact SUV,https://evcosthq.com/models/ford-mustang-mach-e
+ford-f150-lightning,Ford F-150 Lightning Extended,131.0,320,0.4094,Electric Pickup,https://evcosthq.com/models/ford-f150-lightning
+rivian-r1s,Rivian R1S Large Pack,109.4,330,0.3315,3-Row SUV,https://evcosthq.com/models/rivian-r1s
+rivian-r1t,Rivian R1T Large Pack,109.4,330,0.3315,Electric Pickup,https://evcosthq.com/models/rivian-r1t
+chevy-equinox-ev,Chevrolet Equinox EV,85.0,319,0.2665,Compact SUV,https://evcosthq.com/models/chevy-equinox-ev
+chevy-blazer-ev,Chevrolet Blazer EV RS,85.0,324,0.2623,Midsize SUV,https://evcosthq.com/models/chevy-blazer-ev
+bmw-i4,BMW i4 eDrive40,81.1,318,0.255,Luxury Sedan,https://evcosthq.com/models/bmw-i4
+vw-id4,Volkswagen ID.4 Pro,77.0,291,0.2646,Compact SUV,https://evcosthq.com/models/vw-id4
+lucid-air,Lucid Air Pure,84.0,420,0.2,Luxury Sedan,https://evcosthq.com/models/lucid-air
+porsche-taycan,Porsche Taycan Performance Plus,97.0,318,0.305,Luxury Sedan,https://evcosthq.com/models/porsche-taycan
+volvo-ex30,Volvo EX30 Twin Motor,64.0,253,0.253,Subcompact SUV,https://evcosthq.com/models/volvo-ex30

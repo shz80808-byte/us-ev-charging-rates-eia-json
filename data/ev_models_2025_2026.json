@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-28",
+  "source_site": "https://evcosthq.com/models",
+  "models": [
+    {
+      "slug": "tesla-model-y",
+      "model": "Tesla Model Y Long Range",
+      "usable_battery_kwh": 75.0,
+      "epa_range_miles": 311,
+      "efficiency_kwh_per_mile_epa": 0.2412,
+      "segment": "Compact SUV",
+      "page_url": "https://evcosthq.com/models/tesla-model-y"
+    },
+    {
+      "slug": "tesla-model-3",
+      "model": "Tesla Model 3 Long Range",
+      "usable_battery_kwh": 75.0,
+      "epa_range_miles": 341,
+      "efficiency_kwh_per_mile_epa": 0.2199,
+      "segment": "Sedan",
+      "page_url": "https://evcosthq.com/models/tesla-model-3"
+    },
+    {
+      "slug": "tesla-cybertruck",
+      "model": "Tesla Cybertruck AWD",
+      "usable_battery_kwh": 123.0,
+      "epa_range_miles": 325,
+      "efficiency_kwh_per_mile_epa": 0.3785,
+      "segment": "Electric Pickup",
+      "page_url": "https://evcosthq.com/models/tesla-cybertruck"
+    },
+    {
+      "slug": "tesla-model-s",
+      "model": "Tesla Model S AWD",
+      "usable_battery_kwh": 95.0,
+      "epa_range_miles": 402,
+      "efficiency_kwh_per_mile_epa": 0.2363,
+      "segment": "Luxury Sedan",
+      "page_url": "https://evcosthq.com/models/tesla-model-s"
+    },
+    {
+      "slug": "tesla-model-x",
+      "model": "Tesla Model X AWD",
+      "usable_battery_kwh": 95.0,
+      "epa_range_miles": 335,
+      "efficiency_kwh_per_mile_epa": 0.2836,
+      "segment": "Luxury SUV",
+      "page_url": "https://evcosthq.com/models/tesla-model-x"
+    },
+    {
+      "slug": "hyundai-ioniq-5",
+      "model": "Hyundai Ioniq 5 Long Range",
+      "usable_battery_kwh": 84.0,
+      "epa_range_miles": 318,
+      "efficiency_kwh_per_mile_epa": 0.2642,
+      "segment": "Compact SUV",
+      "page_url": "https://evcosthq.com/models/hyundai-ioniq-5"
+    },
+    {
+      "slug": "hyundai-ioniq-6",
+      "model": "Hyundai Ioniq 6 Long Range",
+      "usable_battery_kwh": 77.4,
+      "epa_range_miles": 342,
+      "efficiency_kwh_per_mile_epa": 0.2263,
+      "segment": "Sedan",
+      "page_url": "https://evcosthq.com/models/hyundai-ioniq-6"
+    },
+    {
+      "slug": "kia-ev6",
+      "model": "Kia EV6 Long Range",
+      "usable_battery_kwh": 84.0,
+      "epa_range_miles": 319,
+      "efficiency_kwh_per_mile_epa": 0.2633,
+      "segment": "Compact SUV",
+      "page_url": "https://evcosthq.com/models/kia-ev6"
+    },
+    {
+      "slug": "kia-ev9",
+      "model": "Kia EV9 Long Range",
+      "usable_battery_kwh": 99.8,
+      "epa_range_miles": 304,
+      "efficiency_kwh_per_mile_epa": 0.3283,
+      "segment": "3-Row SUV",
+      "page_url": "https://evcosthq.com/models/kia-ev9"
+    },
+    {
+      "slug": "ford-mustang-mach-e",
+      "model": "Ford Mustang Mach-E Extended",
+      "usable_battery_kwh": 91.0,
+      "epa_range_miles": 320,
+      "efficiency_kwh_per_mile_epa": 0.2844,
+      "segment": "Compact SUV",
+      "page_url": "https://evcosthq.com/models/ford-mustang-mach-e"
+    },
+    {
+      "slug": "ford-f150-lightning",
+      "model": "Ford F-150 Lightning Extended",
+      "usable_battery_kwh": 131.0,
+      "epa_range_miles": 320,
+      "efficiency_kwh_per_mile_epa": 0.4094,
+      "segment": "Electric Pickup",
+      "page_url": "https://evcosthq.com/models/ford-f150-lightning"
+    },
+    {
+      "slug": "rivian-r1s",
+      "model": "Rivian R1S Large Pack",
+      "usable_battery_kwh": 109.4,
+      "epa_range_miles": 330,
+      "efficiency_kwh_per_mile_epa": 0.3315,
+      "segment": "3-Row SUV",
+      "page_url": "https://evcosthq.com/models/rivian-r1s"
+    },
+    {
+      "slug": "rivian-r1t",
+      "model": "Rivian R1T Large Pack",
+      "usable_battery_kwh": 109.4,
+      "epa_range_miles": 330,
+      "efficiency_kwh_per_mile_epa": 0.3315,
+      "segment": "Electric Pickup",
+      "page_url": "https://evcosthq.com/models/rivian-r1t"
+    },
+    {
+      "slug": "chevy-equinox-ev",
+      "model": "Chevrolet Equinox EV",
+      "usable_battery_kwh": 85.0,
+      "epa_range_miles": 319,
+      "efficiency_kwh_per_mile_epa": 0.2665,
+      "segment": "Compact SUV",
+      "page_url": "https://evcosthq.com/models/chevy-equinox-ev"
+    },
+    {
+      "slug": "chevy-blazer-ev",
+      "model": "Chevrolet Blazer EV RS",
+      "usable_battery_kwh": 85.0,
+      "epa_range_miles": 324,
+      "efficiency_kwh_per_mile_epa": 0.2623,
+      "segment": "Midsize SUV",
+      "page_url": "https://evcosthq.com/models/chevy-blazer-ev"
+    },
+    {
+      "slug": "bmw-i4",
+      "model": "BMW i4 eDrive40",
+      "usable_battery_kwh": 81.1,
+      "epa_range_miles": 318,
+      "efficiency_kwh_per_mile_epa": 0.255,
+      "segment": "Luxury Sedan",
+      "page_url": "https://evcosthq.com/models/bmw-i4"
+    },
+    {
+      "slug": "vw-id4",
+      "model": "Volkswagen ID.4 Pro",
+      "usable_battery_kwh": 77.0,
+      "epa_range_miles": 291,
+      "efficiency_kwh_per_mile_epa": 0.2646,
+      "segment": "Compact SUV",
+      "page_url": "https://evcosthq.com/models/vw-id4"
+    },
+    {
+      "slug": "lucid-air",
+      "model": "Lucid Air Pure",
+      "usable_battery_kwh": 84.0,
+      "epa_range_miles": 420,
+      "efficiency_kwh_per_mile_epa": 0.2,
+      "segment": "Luxury Sedan",
+      "page_url": "https://evcosthq.com/models/lucid-air"
+    },
+    {
+      "slug": "porsche-taycan",
+      "model": "Porsche Taycan Performance Plus",
+      "usable_battery_kwh": 97.0,
+      "epa_range_miles": 318,
+      "efficiency_kwh_per_mile_epa": 0.305,
+      "segment": "Luxury Sedan",
+      "page_url": "https://evcosthq.com/models/porsche-taycan"
+    },
+    {
+      "slug": "volvo-ex30",
+      "model": "Volvo EX30 Twin Motor",
+      "usable_battery_kwh": 64.0,
+      "epa_range_miles": 253,
+      "efficiency_kwh_per_mile_epa": 0.253,
+      "segment": "Subcompact SUV",
+      "page_url": "https://evcosthq.com/models/volvo-ex30"
+    }
+  ]
+}
